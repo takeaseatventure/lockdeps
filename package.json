@@ -1,0 +1,40 @@
+{
+  "name": "lockdeps",
+  "version": "0.1.0",
+  "description": "Analyze package-lock.json: find duplicate packages, count transitive deps, and estimate dependency weight. Zero dependencies.",
+  "license": "MIT",
+  "author": "takeaseatventure <takeaseatventure@gmail.com>",
+  "homepage": "https://github.com/takeaseatventure/lockdeps#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/takeaseatventure/lockdeps"
+  },
+  "keywords": [
+    "package-lock",
+    "lockfile",
+    "dependencies",
+    "duplicate",
+    "dedupe",
+    "bundle-size",
+    "node_modules",
+    "npm",
+    "analysis",
+    "health-check"
+  ],
+  "bin": {
+    "lockdeps": "./bin/lockdeps.js"
+  },
+  "main": "./lib/index.js",
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
